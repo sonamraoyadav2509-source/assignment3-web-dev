@@ -1,0 +1,324 @@
+/* =========================
+   RESET
+========================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body{
+  font-family:"Segoe UI",sans-serif;
+  background:#020b12;
+  color:#fff;
+}
+
+/* =========================
+   APP BACKGROUND
+========================= */
+.app{
+  min-height:100vh;
+  padding:30px;
+  background-image:
+    linear-gradient(rgba(0,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,0.05) 1px, transparent 1px);
+  background-size:60px 60px;
+}
+
+/* =========================
+   CARD
+========================= */
+.card{
+  max-width:1250px;
+  margin:auto;
+  padding:25px;
+  background:rgba(0,10,20,0.92);
+  border:1px solid rgba(0,255,255,0.18);
+  box-shadow:0 0 18px rgba(0,255,255,0.08);
+}
+
+/* =========================
+   TITLE
+========================= */
+h1{
+  font-size:72px;
+  font-weight:900;
+  text-transform:uppercase;
+  color:#d8ecff;
+  line-height:1;
+  margin-bottom:30px;
+}
+
+h1 span{
+  color:#00fff7;
+  text-shadow:0 0 18px #00fff7;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+.top-section{
+  display:flex;
+  gap:25px;
+  margin-bottom:30px;
+  align-items:stretch;
+}
+
+/* =========================
+   REGISTER BOX (BIGGER)
+========================= */
+.register-box{
+  flex:2;
+  min-width:500px;
+  border:1px solid rgba(0,255,255,0.18);
+  background:rgba(0,10,20,0.92);
+}
+
+.register-box h2{
+  padding:18px 25px;
+  color:#7fcfff;
+  font-size:14px;
+  letter-spacing:4px;
+  border-bottom:1px solid rgba(0,255,255,0.12);
+}
+
+.register-box input{
+  width:100%;
+  padding:22px 25px;
+  background:transparent;
+  border:none;
+  border-bottom:1px solid rgba(0,255,255,0.12);
+  color:#fff;
+  font-size:18px;
+  outline:none;
+}
+
+.register-box input:focus{
+  background:rgba(0,255,255,0.03);
+}
+
+.register-box button{
+  width:100%;
+  padding:22px;
+  background:transparent;
+  border:none;
+  color:#00fff7;
+  font-size:34px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.register-box button:hover{
+  background:rgba(0,255,255,0.05);
+  text-shadow:0 0 10px #00fff7;
+}
+
+/* =========================
+   STATS (SMALLER)
+========================= */
+.stats{
+  flex:1;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+}
+
+.box{
+  padding:25px;
+  border:1px solid rgba(0,255,255,0.12);
+  background:rgba(0,0,0,0.15);
+}
+
+.box p{
+  color:#6ebeff;
+  font-size:14px;
+  letter-spacing:4px;
+  margin-bottom:15px;
+}
+
+.box h3{
+  font-size:42px;
+  color:#00fff7;
+  text-shadow:0 0 10px rgba(0,255,255,0.4);
+}
+
+/* =========================
+   TABLE SECTION
+========================= */
+.table-section{
+  margin-top:30px;
+  border:1px solid rgba(0,255,255,0.18);
+  overflow-x:auto;
+}
+
+.table-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 25px;
+  border-bottom:1px solid rgba(0,255,255,0.12);
+}
+
+.table-head h2{
+  color:#7fcfff;
+  font-size:15px;
+  letter-spacing:4px;
+}
+
+.table-head span{
+  color:#00fff7;
+  font-size:24px;
+}
+
+/* =========================
+   TABLE
+========================= */
+table{
+  width:100%;
+  border-collapse:collapse;
+  table-layout:fixed;
+}
+
+/* COLORFUL HEADING */
+thead tr{
+  background:linear-gradient(90deg,#00192b,#00354e,#005f73,#00354e,#00192b);
+}
+
+th{
+  padding:18px;
+  text-align:center;
+  color:#00ffff;
+  font-size:18px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  border-bottom:2px solid #00ffff;
+  text-shadow:0 0 8px #00ffff;
+}
+
+td{
+  padding:20px;
+  text-align:center;
+  font-size:20px;
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+
+tbody tr:nth-child(odd){
+  background:rgba(0,255,255,0.02);
+}
+
+tbody tr:nth-child(even){
+  background:rgba(255,255,255,0.01);
+}
+
+tbody tr:hover{
+  background:rgba(0,255,255,0.06);
+  transition:0.3s;
+}
+
+/* SCORE */
+.score{
+  color:#ffd54a;
+  font-size:34px;
+  font-weight:bold;
+}
+
+/* STATUS */
+.pass-badge{
+  color:#00ff99;
+  border:1px solid #00ff99;
+  padding:8px 14px;
+  display:inline-block;
+  background:rgba(0,255,153,0.08);
+}
+
+.fail-badge{
+  color:#ff4d73;
+  border:1px solid #ff4d73;
+  padding:8px 14px;
+  display:inline-block;
+  background:rgba(255,77,115,0.08);
+}
+
+/* UPDATE */
+.update-box{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+}
+
+.small{
+  width:90px;
+  padding:10px;
+  background:transparent;
+  border:1px solid rgba(0,255,255,0.2);
+  color:#fff;
+  text-align:center;
+  font-size:18px;
+}
+
+.save-btn{
+  padding:10px 18px;
+  background:transparent;
+  border:1px solid rgba(0,255,255,0.25);
+  color:#7fcfff;
+  font-size:14px;
+  letter-spacing:2px;
+  cursor:pointer;
+}
+
+.save-btn:hover{
+  color:#00fff7;
+  border-color:#00fff7;
+  box-shadow:0 0 10px rgba(0,255,255,0.3);
+}
+
+/* FOOTER */
+footer{
+  margin-top:20px;
+  text-align:center;
+  color:#5fa6d1;
+  font-size:13px;
+  letter-spacing:4px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .top-section{
+    flex-direction:column;
+  }
+
+  .register-box,
+  .stats{
+    min-width:100%;
+  }
+
+  h1{
+    font-size:48px;
+  }
+}
+
+@media(max-width:600px){
+  .app{
+    padding:15px;
+  }
+
+  h1{
+    font-size:34px;
+  }
+
+  th,td{
+    font-size:14px;
+    padding:12px;
+  }
+
+  .update-box{
+    flex-direction:column;
+  }
+}
